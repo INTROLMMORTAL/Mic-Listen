@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AssemblyName>MicListen</AssemblyName>
+    <RootNamespace>MicListen</RootNamespace>
+    <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+    <Version>0.2.1</Version>
+    <Product>MicListen</Product>
+    <Description>Значок в трее для включения/выключения системного "Прослушивать с данного устройства"</Description>
+  </PropertyGroup>
+
+</Project>
